@@ -1,0 +1,34 @@
+{
+  "ticketCounter": 4,
+  "blacklist": {},
+  "ratings": [
+    {
+      "ticketNum": "0002",
+      "stars": 5,
+      "ratedBy": "1272552123040796716",
+      "claimedBy": "none",
+      "at": "2026-06-30T21:07:49.893Z"
+    },
+    {
+      "ticketNum": "0003",
+      "stars": 5,
+      "ratedBy": "1272552123040796716",
+      "claimedBy": "none",
+      "at": "2026-06-30T21:28:07.814Z"
+    },
+    {
+      "ticketNum": "0003",
+      "stars": 5,
+      "ratedBy": "1272552123040796716",
+      "claimedBy": "none",
+      "at": "2026-06-30T21:28:07.820Z"
+    },
+    {
+      "ticketNum": "0003",
+      "stars": 5,
+      "ratedBy": "1272552123040796716",
+      "claimedBy": "none",
+      "at": "2026-06-30T21:28:07.827Z"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "serverName": "RM|ROBMIN",
+  "serverTag": "RM",
+  "embedColor": "#2B2D31",
+  "successColor": "#57F287",
+  "dangerColor": "#ED4245",
+  "warningColor": "#FEE75C",
+  "footerText": "RM|ROBMIN  •  نظام التذاكر الرسمي",
+
+  "supportRoleIds": [
+    "1513474000662040698"
+  ],
+  "adminRoleIds": [
+     "1513466448100589721"
+  ],
+
+  "ticketCategoryId": "1513469367742894120",
+  "logChannelId": "1519651901228978287",
+  "transcriptChannelId": "1519141759156879430",
+
+  "maxTicketsPerUser": 1,
+"ratingEnabled": true,
+"autoClose": {
+  "enabled": true,
+  "inactivityHours": 24,
+  "checkIntervalMinutes": 30
+},
+
+"priorityLevels": [
+  { "id": "low",    "label": "عادية",    "emoji": "🟢" },
+  { "id": "medium", "label": "مستعجلة",  "emoji": "🟡" },
+  { "id": "high",   "label": "طارئة",    "emoji": "🔴" }
+],
+  "autoDeleteAfterCloseSeconds": 8,
+
+  "panel": {
+    "title": "🎫 مركز الدعم - RM|ROBMIN",
+    "description": "مرحبًا بك في نظام التذاكر الرسمي لسيرفر **RM|ROBMIN**.\nاضغط على الزر بالأسفل واختر نوع التذكرة المناسب لحالتك، وسيقوم فريق الدعم بمساعدتك في أقرب وقت ممكن.\n\n**📌 يرجى الالتزام بالتالي:**\n• لا تفتح أكثر من تذكرة واحدة بنفس الوقت.\n• اشرح مشكلتك بوضوح ودقة.\n• تجنب فتح تذاكر عشوائية أو مزعجة (يعرضك للعقوبة).",
+    "buttonLabel": "📩 فتح تذكرة"
+  },
+
+  "ticketTypes": [
+    { "id": "general",     "label": "دعم عام",          "emoji": "🎫", "description": "للاستفسارات والأسئلة العامة" },
+    { "id": "report",      "label": "إبلاغ عن مخالف",    "emoji": "🚨", "description": "للإبلاغ عن مخالفة أو عضو" },
+    { "id": "partnership", "label": "شراكة / تعاون",     "emoji": "🤝", "description": "طلبات الشراكات والتعاون" },
+    { "id": "billing",     "label": "الشراء والفوترة",   "emoji": "💳", "description": "استفسارات متعلقة بالشراء أو الدفع" },
+    { "id": "appeal",      "label": "استئناف عقوبة",     "emoji": "⚖️", "description": "طلب استئناف بان أو ميوت أو كيك" }
+  ]
+}
